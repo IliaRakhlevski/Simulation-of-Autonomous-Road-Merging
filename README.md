@@ -12,6 +12,16 @@ The simulation models autonomous vehicle merging from a secondary road into a ma
 **Main Concepts:**  
 Adaptive security area, autonomous merging logic, collision detection, state-machine based control, dynamic traffic simulation.
 
+### Demo
+
+One run of the simulation, under a minute, no sound. At first the car merges without looking: the first attempt succeeds,
+the next two end in a crash. Attempts 4–73 are fast-forwarded while the security area adapts. Then attempts 74–77 in real time:
+the trained car stops before the merge point, waits for a gap and joins the main road.
+
+The captions were added for the video. This is one selected run; the statistics over many runs are in [Results](#results).
+
+▶ **[Watch the demo video](docs/media/RoadMerging-demo.mp4)**
+
 ---
 
 ## Overview
